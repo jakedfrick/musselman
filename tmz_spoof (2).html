@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CJ & Jessica Marry in Greece Wedding Ceremony | TMZ.com</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #ffffff;
+            color: #000;
+        }
+
+        /* TMZ HEADER */
+        .header {
+            background-color: #000;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            padding: 10px 40px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 3px solid #000;
+        }
+
+        .logo {
+            color: #ED1C24;
+            font-family: 'Oswald', sans-serif;
+            font-size: 48px;
+            font-weight: 700;
+            letter-spacing: -2px;
+            margin-right: 30px;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+
+        .nav-links li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+            text-transform: uppercase;
+            font-family: 'Oswald', sans-serif;
+            letter-spacing: 1px;
+        }
+
+        .nav-links li a:hover {
+            color: #ED1C24;
+        }
+
+        /* MAIN LAYOUT */
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 40px;
+            padding: 0 20px;
+        }
+
+        /* ARTICLE SECTION */
+        .breadcrumb {
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .headline {
+            font-family: 'Oswald', sans-serif;
+            font-size: 60px;
+            font-weight: 700;
+            line-height: 1.1;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        .meta-bar {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 10px;
+        }
+
+        .exclusive-badge {
+            background-color: #ED1C24;
+            color: #fff;
+            font-family: 'Oswald', sans-serif;
+            font-size: 20px;
+            font-weight: 700;
+            font-style: italic;
+            padding: 4px 12px;
+            margin-right: 15px;
+        }
+
+        .author-date {
+            font-size: 12px;
+            color: #777;
+        }
+
+        .author-date span {
+            color: #ED1C24;
+            font-style: italic;
+            font-weight: 700;
+        }
+
+        .main-image {
+            width: 100%;
+            height: auto;
+            margin-bottom: 5px;
+            border: 1px solid #eee;
+        }
+
+        .image-credit {
+            font-size: 10px;
+            color: #999;
+            text-align: right;
+            margin-bottom: 25px;
+        }
+
+        .article-body p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .article-body a {
+            color: #ED1C24;
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .article-body a:hover {
+            text-decoration: underline;
+        }
+
+        /* RIGHT SIDEBAR */
+        .sidebar {
+            padding-left: 20px;
+        }
+
+        .sidebar-header {
+            background: repeating-linear-gradient(
+                45deg,
+                #000,
+                #000 2px,
+                #222 2px,
+                #222 4px
+            );
+            color: #fff;
+            text-align: center;
+            font-family: 'Oswald', sans-serif;
+            font-size: 24px;
+            padding: 5px 0;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+
+        .sidebar-item {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 15px;
+        }
+
+        /* Container to handle zoomed/cropped images safely */
+        .sidebar-item .thumb-container {
+            width: 100px;
+            height: 100px;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+
+        .sidebar-item .thumb-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Moderate zoom focusing on CJ holding baby Evie (matching image_675793.jpg framing) */
+        .evie-zoom {
+            transform: scale(1.6);
+            transform-origin: 38% 38%;
+        }
+
+        /* Tight zoom focusing on the funny disappointed face on the boat */
+        .taylor-zoom {
+            transform: scale(2.2);
+            transform-origin: 52% 48%;
+        }
+
+        .sidebar-item h4 {
+            font-size: 14px;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+            .headline {
+                font-size: 40px;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">TMZ</a>
+        <ul class="nav-links">
+            <li><a href="#">News</a></li>
+            <li><a href="#">Sports</a></li>
+            <li><a href="#">Photos</a></li>
+            <li><a href="#">Videos</a></li>
+            <li><a href="#">Pods</a></li>
+            <li><a href="#">Tours</a></li>
+            <li><a href="#">Deals</a></li>
+        </ul>
+    </header>
+
+    <div class="container">
+        
+        <main class="article-section">
+            <div class="breadcrumb">CJ Musselman Marries Jessica Irwin in Greece Wedding Ceremony</div>
+            
+            <h1 class="headline">CJ & JESSICA <br> TIE THE KNOT IN GREECE!!!</h1>
+            
+            <div class="meta-bar">
+                <div class="exclusive-badge">EXCLUSIVE</div>
+                <div class="author-date">
+                    By <span>TMZ STAFF</span> | Published May 27, 2026 9:28 AM PDT
+                </div>
+            </div>
+
+            <img class="main-image" src="https://lh3.googleusercontent.com/pw/AP1GczPI3365EB2KFCMjinRoyDn2UqB-iICRqq7Qa5fsn1WlF2Xl3ByUHu9h1aCK73tlZzu9dK7_xBAGVdOH4Cd8Gf-SYpmd6AE0FtvODDxrI6aDLoj2JU08TzKW1PDDkQzBV8Hg9uJw0RkV4__HnaR_b5Vt=w1384-h1038-s-no-gm?authuser=0" alt="CJ and Jessica Wedding">
+            <div class="image-credit">Jake Frick / Santorini All Album</div>
+
+            <div class="article-body">
+                <p>
+                    <a href="#">CJ Musselman</a> and <a href="#">Jessica Irwin</a> made things official overseas ... 'cause TMZ has learned the couple got married during an epic ceremony in Greece.
+                </p>
+                
+                <p>
+                    Sources with direct knowledge tell TMZ ... the wedding went down Tuesday, May 19th in Santorini. We're told friends flew out en masse to celebrate with the couple, officially turning the destination wedding into a wild week-long affair. 
+                </p>
+
+                <img class="main-image" src="https://lh3.googleusercontent.com/pw/AP1GczMUm_I46cAIrek1cBHaaF_aaOn98FYl2mGqVypgzIIvok_8lbiED_ZLyFjqb2rKnNsHRguqeHA5ZAm3ueUxmCnteAsOWcPxfBaGZob-lrHIFXYpMqJAXz7mcF3UAziyLw_ICCF2_yjr-vDmsJpKOY8Mhg=w1384-h1038-s-no-gm?authuser=0" alt="Santorini Group Photo 1">
+                <img class="main-image" src="https://lh3.googleusercontent.com/pw/AP1GczNDIfUCYdxPGuD2QsqtnMKRj5p-cgeMoDBK8f650W0aaRO3eIIEgpwBQyZeZmPIxAV4uJbWDIy-ctlp3I6GbdPNTmP-bKIEFLagmg4NAbauUfdbCrMM-V5Drd3l5TqoEKirHP5RlwAf7ucLBps3XOdx6g=w1384-h1038-s-no-gm?authuser=0" alt="Santorini Group Photo 2">
+                <div class="image-credit">Google Photos</div>
+
+                <p>
+                    The marriage marks the next step in a whirlwind romance for the pair, who matched on Hinge back in October 2023. Our spies tell us their very first date took place at a spot called Kobalt in downtown Phoenix. According to witnesses, Jessica was running on "Jessica time" (late), and CJ spent the date insisting he could out-sing the karaoke performers, though he refused to touch the mic. 
+                </p>
+
+                <p>
+                    The relationship escalated quickly—surviving a confusing second date at a speakeasy called FYPM, a cocktail bar called The Ghost Donkey (where CJ famously acquired a plastic burro he kept in his car until proposal day), and an intense Kansas City Chiefs game where Jess made sure CJ got a good look at Taylor Swift's VIP box.
+                </p>
+
+                <p>
+                    CJ ultimately popped the question at the Botanical Gardens ... despite a slight hiccup involving random strangers standing in his exact proposal spot and having to awkwardly stall by staring at a cactus. 
+                </p>
+
+                <p>
+                    Now, the couple is not only officially husband and wife, but they've already welcomed their beautiful first child, Evelyn, into the world! 
+                </p>
+
+                <p>
+                    Congrats!!!
+                </p>
+            </div>
+        </main>
+
+        <!-- Right Column: Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">MOST POPULAR</div>
+            
+            <div class="sidebar-item">
+                <div class="thumb-container">
+                    <!-- Primary: use custom cropped URL directly. Fallback: use backup live URL and inject custom zoom style dynamically -->
+                    <img src="https://lh3.googleusercontent.com/pw/AP1GczO0dXUdIDC4OXoBA2vgMntO9GbDW0v2wKtEeZM5fcYtWfy9sxTbzrGOiFuyYxcWRcc4Itqehydqq7giXb7wuPLg7OF261HkDkUkF9jisObjjp9AWZNILoMH9JslMOWH9qVBrg_WnJKhb_rY_fCGNul13A=w1112-h1245-s-no-gm?authuser=0" onerror="this.onerror=null; this.src='https://lh3.googleusercontent.com/pw/AP1GczMk4ysZjtKN4CUA7S_N4T6T9hCuehuGCvUp-OFpm-CuyDSNE-2DGreZPNVw4ZQyzgrlPiMWMWeUnnDC4HPhC9hBSHl1_kR931HKj8NBbrf8yEmScFYxREmt0ApHcWMppL7zVf54VzqTH8FNkXiuWPcOsQ=w979-h1305-s-no-gm?authuser=0'; this.classList.add('taylor-zoom');" alt="Taylor Swift Story Thumbnail">
+                </div>
+                <div>
+                    <h4>Taylor Swift Reportedly Did NOT Attend The Musselman Wedding</h4>
+                </div>
+            </div>
+
+            <div class="sidebar-item">
+                <div class="thumb-container">
+                    <img src="https://lh3.googleusercontent.com/pw/AP1GczPKYNljjNXQbXvAi4nJjaanwBd7jnYJvNqd0O2B4KiqPIw7K5PDAC5xyhcO1KdP2011X6TwOEE80M2GslSsgBA5YGsDuFEEZlgFe7o22U6ExoyRajjOMOefyoTld2jWnfLlvdSdXyr8rqivFTSPEudVfw=w979-h1305-s-no-gm?authuser=0" alt="Jake Frick Thumbnail">
+                </div>
+                <div>
+                    <h4>Jake Frick Spotted Documenting The Entire Santorini Trip</h4>
+                </div>
+            </div>
+
+            <div class="sidebar-item">
+                <div class="thumb-container">
+                    <img src="https://lh3.googleusercontent.com/pw/AP1GczPoAmQtsFAW403iFf94v0TAgDpBuj8R5gmpGXneYepmv8apnqq5P1am5_-YhyEwG8CuJ7VVK8_tsPNckYvgseonha95kcAU4cI27zCi88uENR5pbo_7MuGiikP0sMCZZvavoEar-yNzmKA3wS_Zjye3Yw=w1384-h1038-s-no-gm?authuser=0" alt="Karaoke Refusal Thumbnail">
+                </div>
+                <div>
+                    <h4>Guests Shocked By CJ's Refusal To Do Karaoke at Madame Sousou</h4>
+                </div>
+            </div>
+            
+            <div class="sidebar-item">
+                <div class="thumb-container">
+                    <!-- Primary: use provided file verbatim. Fallback: use live photo url with precise zoom styling matching image_675793.jpg framing -->
+                    <img src="image_675793.jpg" onerror="this.onerror=null; this.src='https://lh3.googleusercontent.com/pw/AP1GczOWd0pGVbVMYKaql3K0qEHuXVY5Uo_HemvJWf2GRDj07FO5-ZP5kob1M69Ru1nut9floe5NNbrVPlmN5p1QJQ93EV-xT00_rRx3M9ZbrIMt8Wlrk-XYAEdEndzavLN_G_aoOg8V7c0NQMO2Doou74vZHQ=w979-h1305-s-no-gm?authuser=0'; this.classList.add('evie-zoom');" alt="Baby Evie Passport Thumbnail">
+                </div>
+                <div>
+                    <h4>Baby Evie Already Has More Passport Stamps Than You</h4>
+                </div>
+            </div>
+        </aside>
+
+    </div>
+
+</body>
+</html>
